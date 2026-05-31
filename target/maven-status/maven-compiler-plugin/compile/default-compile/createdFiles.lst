@@ -5,6 +5,7 @@ com/csczygiol/trouble_ticket_api/dto/TicketResponse.class
 com/csczygiol/trouble_ticket_api/service/TroubleTicketService.class
 com/csczygiol/trouble_ticket_api/dto/CreateTicketRequest.class
 com/csczygiol/trouble_ticket_api/exception/TicketNotFoundException.class
+com/csczygiol/trouble_ticket_api/dto/TicketPageResponse.class
 com/csczygiol/trouble_ticket_api/dto/UpdateStatusRequest.class
 com/csczygiol/trouble_ticket_api/exception/GlobalExceptionHandler.class
 com/csczygiol/trouble_ticket_api/controller/TroubleTicketController.class

@@ -1,6 +1,7 @@
 /Users/claudesczygiol/trouble-ticket-api/src/main/java/com/csczygiol/trouble_ticket_api/TroubleTicketApiApplication.java
 /Users/claudesczygiol/trouble-ticket-api/src/main/java/com/csczygiol/trouble_ticket_api/controller/TroubleTicketController.java
 /Users/claudesczygiol/trouble-ticket-api/src/main/java/com/csczygiol/trouble_ticket_api/dto/CreateTicketRequest.java
+/Users/claudesczygiol/trouble-ticket-api/src/main/java/com/csczygiol/trouble_ticket_api/dto/TicketPageResponse.java
 /Users/claudesczygiol/trouble-ticket-api/src/main/java/com/csczygiol/trouble_ticket_api/dto/TicketResponse.java
 /Users/claudesczygiol/trouble-ticket-api/src/main/java/com/csczygiol/trouble_ticket_api/dto/UpdateStatusRequest.java
 /Users/claudesczygiol/trouble-ticket-api/src/main/java/com/csczygiol/trouble_ticket_api/dto/UpdateTicketRequest.java
