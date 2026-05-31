@@ -1,9 +1,7 @@
-package com.company.troubleticket.dto;
+package com.csczygiol.trouble_ticket_api.dto;
 
-import com.company.troubleticket.model.TicketPriority;
-import jakarta.validation.constraints.NotBlank;
-import jakarta.validation.constraints.NotNull;
-import jakarta.validation.constraints.Size;
+import com.csczygiol.trouble_ticket_api.model.TicketPriority;
+import jakarta.validation.constraints.*;
 
 public record CreateTicketRequest(
     @NotBlank @Size(min = 3, max = 255) String title,

@@ -1,6 +1,6 @@
-package com.company.troubleticket.dto;
+package com.csczygiol.trouble_ticket_api.dto;
 
-import com.company.troubleticket.model.TicketStatus;
+import com.csczygiol.trouble_ticket_api.model.TicketStatus;
 import jakarta.validation.constraints.NotNull;
 
 public record UpdateStatusRequest(

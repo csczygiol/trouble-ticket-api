@@ -1,3 +1,13 @@
 com/csczygiol/trouble_ticket_api/model/TicketStatus.class
 com/csczygiol/trouble_ticket_api/entity/TroubleTicketEntity.class
 com/csczygiol/trouble_ticket_api/TroubleTicketApiApplication.class
+com/csczygiol/trouble_ticket_api/dto/TicketResponse.class
+com/csczygiol/trouble_ticket_api/service/TroubleTicketService.class
+com/csczygiol/trouble_ticket_api/dto/CreateTicketRequest.class
+com/csczygiol/trouble_ticket_api/exception/TicketNotFoundException.class
+com/csczygiol/trouble_ticket_api/dto/UpdateStatusRequest.class
+com/csczygiol/trouble_ticket_api/exception/GlobalExceptionHandler.class
+com/csczygiol/trouble_ticket_api/controller/TroubleTicketController.class
+com/csczygiol/trouble_ticket_api/dto/UpdateTicketRequest.class
+com/csczygiol/trouble_ticket_api/model/TicketPriority.class
+com/csczygiol/trouble_ticket_api/repository/TroubleTicketRepository.class

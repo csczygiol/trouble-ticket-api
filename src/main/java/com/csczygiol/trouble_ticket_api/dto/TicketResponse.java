@@ -1,8 +1,8 @@
-package com.company.troubleticket.dto;
+package com.csczygiol.trouble_ticket_api.dto;
 
-import com.company.troubleticket.model.TicketPriority;
-import com.company.troubleticket.model.TicketStatus;
-import com.company.troubleticket.model.TroubleTicketEntity;
+import com.csczygiol.trouble_ticket_api.entity.TroubleTicketEntity;
+import com.csczygiol.trouble_ticket_api.model.TicketPriority;
+import com.csczygiol.trouble_ticket_api.model.TicketStatus;
 
 import java.time.Instant;
 import java.util.UUID;
