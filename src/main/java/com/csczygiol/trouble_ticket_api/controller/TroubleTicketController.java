@@ -6,7 +6,6 @@ import com.csczygiol.trouble_ticket_api.model.TicketStatus;
 import com.csczygiol.trouble_ticket_api.service.TroubleTicketService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
-import org.springframework.data.domain.Page;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
@@ -20,12 +19,12 @@ public class TroubleTicketController {
     private final TroubleTicketService service;
 
     @GetMapping
-    public Page<TicketResponse> list(
+    public TicketPageResponse list(
             @RequestParam(required = false) TicketStatus status,
             @RequestParam(required = false) TicketPriority priority,
             @RequestParam(defaultValue = "0") int page,
             @RequestParam(defaultValue = "20") int size) {
-        return service.list(status, priority, page, size);
+        return TicketPageResponse.from(service.list(status, priority, page, size));
     }
 
     @GetMapping("/{id}")
